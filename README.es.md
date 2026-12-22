@@ -49,7 +49,7 @@ Acompa√±o a desarrolladores hacia roles senior y de arquitectura, y doy formaci√
 
 | | |
 |---|---|
-| **Lenguajes** | `Java` `Kotlin` `TypeScript` `Go` |
+| **Lenguajes** | `Java` `Kotlin` `TypeScript` `Python` `Go` |
 | **Backend** | `Spring Boot` `Quarkus` `Apache Camel` `Node.js` `NestJS` |
 | **Frontend** | `Angular` `React` `Next.js` |
 | **Datos y eventos** | `Kafka` `Debezium` `PostgreSQL` `Oracle` `MongoDB` `Redis` |

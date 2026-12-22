@@ -49,7 +49,7 @@ I coach developers into senior and architect roles and run corporate AI training
 
 | | |
 |---|---|
-| **Languages** | `Java` `Kotlin` `TypeScript` `Go` |
+| **Languages** | `Java` `Kotlin` `TypeScript` `Python` `Go` |
 | **Backend** | `Spring Boot` `Quarkus` `Apache Camel` `Node.js` `NestJS` |
 | **Frontend** | `Angular` `React` `Next.js` |
 | **Data & events** | `Kafka` `Debezium` `PostgreSQL` `Oracle` `MongoDB` `Redis` |
